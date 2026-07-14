@@ -9,7 +9,7 @@ const Exercise2 = () => {
         const isLuxury = device.price >= 1000;
 
         return (
-          <li>{device.name} {isLuxury ? '💰 高級品' : '🛒 お買い得'}</li>
+          <li key={device.id}>{device.name} {isLuxury ? '💰 高級品' : '🛒 お買い得'}</li>
         );
       })}
     </ul>
