@@ -1,3 +1,5 @@
+import { users, devices } from "./../data/data.js";
+
 const Exercise1 = () => {
   return (
     <ul>
